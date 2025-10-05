@@ -1,0 +1,7 @@
+sources:
+  - name: project_airflow
+    dataset: project_airflow
+    tables:
+      - name: products
+      - name: suppliers
+      - name: inventory_transactions
