@@ -1,0 +1,12 @@
+# data processing
+pandas==2.2.2
+
+# database connectivity
+sqlalchemy==2.0.34
+psycopg2-binary==2.9.9
+
+# optional utilities
+python-dotenv==1.0.1   # kalau mau load credential dari .env
+pyarrow==17.0.0        # kalau nanti butuh baca file parquet/arrow
+
+dbt-postgres==1.9.1
